@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1C1C1C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 550px;
+    width: 100%;
+    background-color: #2F3E53;
+    padding: 50px 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #4ADF86;
+    font-weight: 800;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #D5D4D8;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #4ADF86;
+    color: #1C1C1C;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+}
+
+button:hover {
+    background-color: #3CB76E;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(74, 223, 134, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#divider {
+    border: 0;
+    height: 2px;
+    width: 100%;
+    background-color: #273549;
+    margin-bottom: 25px;
+}
+
+.passwords-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.password-display {
+    width: 100%;
+    min-height: 45px;
+    padding: 12px 15px;
+    background-color: #273549;
+    color: #4ADF86;
+    font-size: 16px;
+    font-family: 'Courier New', monospace;
+    border-radius: 8px;
+    border: 2px solid #273549;
+    word-break: break-all;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-display:hover {
+    background-color: #1e2936;
+    border-color: #4ADF86;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(74, 223, 134, 0.2);
+}
+
+.password-display:empty::before {
+    content: 'Click Generate Password';
+    color: #6B7A8F;
+    font-family: Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+    
+    h1, h2 {
+        font-size: 32px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+}
